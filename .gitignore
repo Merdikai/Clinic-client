@@ -13,6 +13,7 @@
 *.tsbuildinfo
 .esbuild/
 .vite/
+.vercel/
 
 # ==========================================
 # 2. Node & Package Managers
