@@ -41,24 +41,29 @@
   --space-48: 48px;
 
   /* Border Radius */
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
 
-  /* Elevation */
+  /* Elevation — Crisp hairline + subtle ambient depth */
   --shadow-none: none;
-  --shadow-card: 0 1px 3px 0 rgba(15, 23, 42, 0.06), 0 1px 2px -1px rgba(15, 23, 42, 0.04);
-  --shadow-hover: 0 4px 12px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.05);
+  --shadow-card: 0 1px 2px 0 rgba(15, 23, 42, 0.04), 0 1px 3px 0 rgba(15, 23, 42, 0.03);
+  --shadow-hover: 0 8px 20px -4px rgba(15, 23, 42, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
 
-  /* Light Theme Surfaces (Warm Clinical Enterprise) */
-  --surface-page: #f8fafc;
+  /* Light Theme Surfaces (Crisp Clinical Slate) */
+  --surface-page: #f4f7fa;
   --surface-card: #ffffff;
   --surface-subtle: #f1f5f9;
-  --surface-hover: #e2e8f0;
-  --surface-sidebar: #ffffff;
-  --surface-sidebar-active: rgba(2, 132, 199, 0.08);
+  --surface-hover: #e8eef5;
+  --surface-sidebar: #fbfcfe;
+  --surface-topbar: rgba(255, 255, 255, 0.88);
+  --surface-sidebar-active: rgba(2, 132, 199, 0.09);
   --surface-modal: #ffffff;
-  --modal-scrim: rgba(15, 23, 42, 0.5);
+  --modal-scrim: rgba(15, 23, 42, 0.52);
+  --accent-soft: rgba(2, 132, 199, 0.08);
+  --space-6: 6px;
+  --space-10: 10px;
 
   /* Light Theme Borders */
   --border-subtle: #e2e8f0;
@@ -122,18 +127,20 @@
   color-scheme: dark;
 
   /* Deep Dark Blue Surfaces */
-  --surface-page: #0a0f1d;
+  --surface-page: #080d1a;
   --surface-card: #0f172a;
-  --surface-subtle: #17233f;
-  --surface-hover: #1e293b;
-  --surface-sidebar: #090e1a;
+  --surface-subtle: #15203b;
+  --surface-hover: #1b2847;
+  --surface-sidebar: #0b1120;
+  --surface-topbar: rgba(11, 17, 32, 0.88);
   --surface-sidebar-active: rgba(56, 189, 248, 0.12);
   --surface-modal: #0f172a;
-  --modal-scrim: rgba(2, 6, 23, 0.8);
+  --modal-scrim: rgba(2, 6, 23, 0.82);
+  --accent-soft: rgba(56, 189, 248, 0.12);
 
-  /* Deep Dark Blue Elevations */
-  --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.35), 0 1px 2px -1px rgba(0, 0, 0, 0.2);
-  --shadow-hover: 0 6px 16px -2px rgba(0, 0, 0, 0.5), 0 2px 8px -2px rgba(56, 189, 248, 0.08);
+  /* Deep Dark Blue Elevations with subtle top-edge highlight */
+  --shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.45), inset 0 1px 0 0 rgba(148, 163, 184, 0.06);
+  --shadow-hover: 0 10px 24px -4px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(56, 189, 248, 0.22), inset 0 1px 0 0 rgba(148, 163, 184, 0.1);
 
   /* Blue-Tinted Slate Borders */
   --border-subtle: #1e293b;
