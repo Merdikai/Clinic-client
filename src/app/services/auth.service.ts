@@ -72,19 +72,23 @@ export class AuthService {
   initializeSession(): Observable<void> {
     this.scrubLegacyStorageTokens();
 
+    if (!this.getStoredUser()) {
+      // Warm CSRF cookie in the background so cold-starting APIs never block first paint.
+      this.ensureCsrfCookie().pipe(catchError(() => of(void 0))).subscribe();
+      return of(void 0);
+    }
+
     return this.ensureCsrfCookie().pipe(
-      switchMap(() => {
-        if (!this.getStoredUser()) {
-          return of(void 0);
-        }
-        return this.refreshToken().pipe(
+      catchError(() => of(void 0)),
+      switchMap(() =>
+        this.refreshToken().pipe(
           map(() => void 0),
           catchError(() => {
             this.clearAuth();
             return of(void 0);
           })
-        );
-      }),
+        )
+      ),
       catchError(() => of(void 0))
     );
   }
