@@ -206,7 +206,9 @@ Color conveys clinical and financial state, never mere decoration:
 - **Eliminated Distractions:** Zero decorative hero banners, unneeded gradients, or redundant icons.
 - **Consistent Page Layouts:** Every screen features an accessible `<app-page-header>` with clear actions.
 
-### 4. WCAG 2.1 AA Accessibility
+### 4. WCAG 2.1 AA Accessibility & Mobile/Tablet Responsiveness
+- **Mobile Slide-Over Drawer:** Off-canvas navigation drawer with backdrop and auto-close on navigation (`<= 960px`), paired with `100dvh` dynamic viewport sizing and safe-area insets.
+- **Dedicated Responsive System ([`_responsive.scss`](src/styles/_responsive.scss)):** 2-column compact mobile KPI grids, fluid `clamp()` typography, `44×44px` coarse-pointer touch targets, scrollable tables, and `90dvh` mobile-adapted modals.
 - **Full Keyboard Navigation:** Logical tab sequences across all data tables, filters, and modal dialogues.
 - **Visible Focus Rings:** High-visibility focus rings on all interactive elements.
 - **Screen Reader Support:** Semantic HTML (`<main>`, `<nav>`, `<h1>`), explicit `aria-label` tags, and `aria-live="polite"` snackbar announcements.
