@@ -47,6 +47,10 @@
 - **NgRx SignalStore:** Enterprise-scale declarative state management with composable features (`withState`, `withComputed`, `withMethods`).
 - **Real-Time SignalR WebSockets:** Live streaming of triage status transitions, critical panic lab values, emergency radiology orders, and cashier invoices.
 
+### Live Cloud Deployment
+- **Live Portal:** [clinic-management-lake-eight.vercel.app](https://clinic-management-lake-eight.vercel.app) (Vercel CDN with SPA rewrites)
+- **Backend API:** [clinic-management-api-kitk.onrender.com](https://clinic-management-api-kitk.onrender.com) (Cross-origin HTTPS + SignalR)
+
 ---
 
 ## 🎨 Dual Theme System (Deep Dark Blue & Light)
