@@ -1390,3 +1390,30 @@
   background: black;
   border-radius: var(--radius-sm);
 }
+
+@media (max-width: 640px) {
+  .radiology-page {
+    gap: var(--space-12);
+  }
+
+  .tab-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tab-btn {
+    white-space: nowrap;
+    padding: var(--space-8) var(--space-12);
+    font-size: var(--text-12);
+  }
+
+  .modal-header,
+  .modal-footer {
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .modal-body {
+    padding: var(--space-16);
+  }
+}
