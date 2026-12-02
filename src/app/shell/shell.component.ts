@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, inject, signal, computed, OnInit } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { CommonModule } from '@angular/common';
-import { RouterModule, Router } from '@angular/router';
+import { RouterModule, Router, NavigationEnd } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { HttpErrorResponse } from '@angular/common/http';
 import { MatIconModule } from '@angular/material/icon';
@@ -11,7 +11,7 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
 import { of } from 'rxjs';
-import { catchError, retry } from 'rxjs/operators';
+import { catchError, filter, retry } from 'rxjs/operators';
 import { AuthService } from '../services/auth.service';
 import { PermissionService } from '../services/permission.service';
 import { StaffDutyService } from '../services/staff-duty.service';
@@ -87,6 +87,7 @@ export class ShellComponent implements OnInit {
   };
 
   readonly isCollapsed = signal<boolean>(false);
+  readonly isMobileMenuOpen = signal<boolean>(false);
   readonly isSwitchingAccount = signal<boolean>(false);
   readonly currentUser = this.authService.currentUser;
   readonly pharmacyMetrics = signal<PharmacyMetrics | null>(null);
@@ -217,6 +218,13 @@ export class ShellComponent implements OnInit {
   dutyLoading = false;
 
   ngOnInit(): void {
+    this.router.events
+      .pipe(
+        filter((event): event is NavigationEnd => event instanceof NavigationEnd),
+        takeUntilDestroyed(this.destroyRef)
+      )
+      .subscribe(() => this.closeMobileMenu());
+
     this.liveSync.connect();
     this.permissionService.loadAllPermissions();
 
@@ -332,6 +340,9 @@ export class ShellComponent implements OnInit {
   onEscapeKey(): void {
     if (this.showDutyModal) {
       this.closeDutyModal();
+    }
+    if (this.isMobileMenuOpen()) {
+      this.closeMobileMenu();
     }
   }
 
@@ -512,6 +523,14 @@ export class ShellComponent implements OnInit {
 
   toggleSidebar(): void {
     this.isCollapsed.update((v) => !v);
+  }
+
+  toggleMobileMenu(): void {
+    this.isMobileMenuOpen.update((v) => !v);
+  }
+
+  closeMobileMenu(): void {
+    this.isMobileMenuOpen.set(false);
   }
 
   getRoleIcon(role: string): string {

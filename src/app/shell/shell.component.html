@@ -1,7 +1,9 @@
 <div class="app-layout">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <aside class="sidebar" [class.collapsed]="isCollapsed()">
+  <div class="mobile-drawer-backdrop" *ngIf="isMobileMenuOpen()" (click)="closeMobileMenu()" aria-hidden="true"></div>
+
+  <aside class="sidebar" [class.collapsed]="isCollapsed()" [class.mobile-open]="isMobileMenuOpen()">
     <div class="sidebar-header">
       <a routerLink="/dashboard" class="brand-wordmark" [attr.aria-label]="isCollapsed() ? 'CliniCare home' : null">
         <div class="brand-logo-icon" aria-hidden="true">
@@ -617,6 +619,11 @@
   <div class="workspace-column">
     <header class="topbar">
       <div class="topbar-left">
+        <button mat-icon-button type="button" class="mobile-menu-btn" (click)="toggleMobileMenu()"
+          [attr.aria-label]="isMobileMenuOpen() ? 'Close navigation menu' : 'Open navigation menu'"
+          [attr.aria-expanded]="isMobileMenuOpen()">
+          <mat-icon aria-hidden="true">{{ isMobileMenuOpen() ? 'close' : 'menu' }}</mat-icon>
+        </button>
         <span class="workspace-label" i18n="@@shell.workspaceLabel">{{ activeSimulatedRole() }} Workspace</span>
 
         @if (isDevMode || availableRoles().length > 1) {
