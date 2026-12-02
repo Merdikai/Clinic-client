@@ -171,10 +171,26 @@
 
 @media (max-width: 768px) {
   .summary-strip {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-10);
   }
 
   .search-field {
     max-inline-size: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .patient-list-page {
+    gap: var(--space-16);
+  }
+
+  .summary-card,
+  .directory-surface {
+    padding: var(--space-12);
+  }
+
+  .summary-value {
+    font-size: 1.25rem;
   }
 }
