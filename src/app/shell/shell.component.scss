@@ -152,34 +152,31 @@
   &:hover {
     background-color: var(--surface-hover);
     color: var(--text-primary);
-    transform: translateX(3px);
 
     mat-icon {
       color: var(--text-primary);
-      transform: scale(1.05);
     }
   }
 
   &.active {
-    background-color: var(--surface-subtle);
+    background-color: var(--surface-sidebar-active);
     color: var(--action-primary);
-    border-color: var(--border-default);
+    border-color: transparent;
     font-weight: 600;
 
     &::before {
       content: '';
       position: absolute;
       left: 0;
-      top: 18%;
-      height: 64%;
-      width: 3.5px;
-      border-radius: 0 4px 4px 0;
+      top: 20%;
+      height: 60%;
+      width: 3px;
+      border-radius: 0 3px 3px 0;
       background-color: var(--action-primary);
     }
 
     mat-icon {
       color: var(--action-primary);
-      filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.4));
     }
   }
 }
@@ -312,15 +309,15 @@
   inline-size: 34px;
   block-size: 34px;
   border-radius: var(--radius-md);
-  background: linear-gradient(135deg, var(--action-primary), #0284c7);
-  color: var(--text-inverse);
+  background-color: var(--accent-soft);
+  color: var(--action-primary);
+  border: 1px solid var(--border-default);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: var(--text-14);
   font-weight: 700;
   flex-shrink: 0;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
 }
 
 .user-details {
@@ -357,7 +354,8 @@
 
 .topbar {
   min-block-size: 56px;
-  background-color: var(--surface-card);
+  background-color: var(--surface-topbar);
+  backdrop-filter: blur(8px);
   border-block-end: 1px solid var(--border-subtle);
   padding: var(--space-8) var(--space-24);
   display: flex;
@@ -415,8 +413,8 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-8);
-  padding: 4px var(--space-8);
-  border-radius: var(--radius-sm);
+  padding: 4px var(--space-12);
+  border-radius: var(--radius-full);
   background-color: var(--surface-subtle);
   border: 1px solid var(--border-subtle);
   font-size: var(--text-12);
@@ -424,8 +422,8 @@
   color: var(--text-muted);
 
   .sync-dot {
-    inline-size: 8px;
-    block-size: 8px;
+    inline-size: 7px;
+    block-size: 7px;
     border-radius: 50%;
     background-color: var(--text-disabled);
     transition: background-color 0.2s ease;
@@ -438,7 +436,6 @@
 
     .sync-dot {
       background-color: var(--semantic-success-accent);
-      box-shadow: 0 0 6px var(--semantic-success-accent);
     }
   }
 
