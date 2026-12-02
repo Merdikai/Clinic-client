@@ -1,0 +1,143 @@
+/* ==========================================================================
+   MOBILE & TABLET RESPONSIVE SYSTEM
+   Dedicated breakpoints for Tablets (<= 1024px) & Phones (<= 640px),
+   touch target sizing (WCAG 2.5.5), fluid typography, and mobile dialogs.
+   ========================================================================== */
+
+/* 1. Fluid Typography & Typographic Balance (WCAG 1.4.4 safe <= 2.5x ratio) */
+h1 {
+  font-size: clamp(1.25rem, 1.05rem + 1vw, 1.5rem);
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(1.0625rem, 0.95rem + 0.6vw, 1.25rem);
+  text-wrap: balance;
+}
+
+h3 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+/* 2. Touch-Device Target Sizing (WCAG 2.5.5) */
+:root {
+  --target-size: 24px;
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
+
+  :where(
+    button:not(.mat-mdc-icon-button):not(.compact-chip-btn),
+    select,
+    [role='button'],
+    nav a
+  ) {
+    min-block-size: var(--target-size);
+  }
+}
+
+/* 3. Tablet Breakpoint (<= 1024px) */
+@media (max-width: 1024px) {
+  .mat-mdc-dialog-container .mdc-dialog__surface {
+    max-inline-size: min(94vw, 680px);
+  }
+}
+
+/* 4. Mobile Phone Breakpoint (<= 640px) */
+@media (max-width: 640px) {
+  /* Safe-area bottom padding for notched phones & gesture bars */
+  .content-scroller {
+    padding-bottom: max(var(--space-24), env(safe-area-inset-bottom, 0px));
+    scroll-padding-bottom: calc(3.5rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Compact Material Card & Table Density on Phones */
+  .mat-mdc-card {
+    border-radius: var(--radius-md);
+  }
+
+  .mat-mdc-header-cell,
+  .mat-mdc-cell {
+    padding-inline: 10px !important;
+    padding-block: 8px !important;
+    font-size: var(--text-12) !important;
+    white-space: nowrap;
+  }
+
+  /* Compact Material Tabs so labels don't overflow awkwardly */
+  .mat-mdc-tab-labels {
+    overflow-x: auto;
+  }
+
+  .mat-mdc-tab {
+    min-inline-size: auto !important;
+    padding-inline: 12px !important;
+  }
+
+  /* Compact Paginator on Narrow Screens */
+  .mat-mdc-paginator-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 8px !important;
+    min-block-size: auto !important;
+  }
+
+  .mat-mdc-paginator-page-size {
+    margin-right: 4px !important;
+  }
+
+  /* Mobile-Adapted Material Dialogs & Popups */
+  .cdk-overlay-pane {
+    max-inline-size: calc(100vw - 24px) !important;
+  }
+
+  .mat-mdc-dialog-container {
+    --mdc-dialog-container-shape: var(--radius-md);
+    max-inline-size: calc(100vw - 24px) !important;
+    max-block-size: 90dvh !important;
+  }
+
+  .mat-mdc-dialog-container .mdc-dialog__surface {
+    max-block-size: 90dvh !important;
+    border-radius: var(--radius-md) !important;
+  }
+
+  .mat-mdc-dialog-title {
+    padding: 14px 16px 8px !important;
+    font-size: var(--text-16) !important;
+  }
+
+  .mat-mdc-dialog-content {
+    padding: 8px 16px 14px !important;
+  }
+
+  .mat-mdc-dialog-actions {
+    padding: 10px 16px 14px !important;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Compact Buttons & Toolbars */
+  .mat-mdc-button-base {
+    font-size: var(--text-12);
+    padding-inline: 12px !important;
+  }
+
+  .mat-mdc-icon-button {
+    padding-inline: 0 !important;
+  }
+
+  /* Compact Form Fields on Phones */
+  .mat-mdc-form-field {
+    font-size: var(--text-14);
+  }
+}
