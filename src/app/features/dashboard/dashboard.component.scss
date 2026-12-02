@@ -786,3 +786,108 @@
     border-block-start: 1px solid var(--border-default);
   }
 }
+
+/* ==========================================================================
+   MOBILE & TABLET RESPONSIVE DASHBOARD LAYOUT
+   ========================================================================== */
+@media (max-width: 960px) {
+  .dashboard-page {
+    padding: var(--space-16);
+    gap: var(--space-16);
+  }
+
+  .dash-two-col,
+  .dash-stack {
+    gap: var(--space-16);
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-page {
+    padding: var(--space-12);
+    gap: var(--space-12);
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-10);
+  }
+
+  .kpi-card {
+    padding: var(--space-12);
+    gap: 2px;
+  }
+
+  .kpi-icon {
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    font-size: 15px;
+  }
+
+  .kpi-val {
+    font-size: 1.25rem;
+  }
+
+  .kpi-sub {
+    font-size: 11px;
+  }
+
+  .dash-panel {
+    padding: var(--space-16);
+    gap: var(--space-12);
+  }
+
+  .panel-actions {
+    width: 100%;
+
+    > button,
+    > a {
+      flex: 1 1 auto;
+    }
+  }
+
+  .action-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+  }
+
+  .action-tile {
+    padding: var(--space-10) var(--space-12);
+  }
+
+  .workflow-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-10);
+    padding: var(--space-12);
+  }
+
+  .modal-backdrop {
+    padding: var(--space-12);
+  }
+
+  .modal-dialog {
+    max-block-size: 92dvh;
+  }
+
+  .modal-header,
+  .modal-footer {
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .modal-footer {
+    flex-wrap: wrap;
+  }
+
+  .modal-body {
+    padding: var(--space-16);
+  }
+}
+
+@media (max-width: 359px) {
+  .kpi-grid,
+  .action-grid {
+    grid-template-columns: 1fr;
+  }
+}
