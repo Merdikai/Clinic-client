@@ -59,14 +59,11 @@ const INFO_STATUSES = new Set([
       color: var(--semantic-neutral-text);
       font-size: var(--text-12);
       font-weight: 600;
+      font-variant-numeric: tabular-nums;
       line-height: 1.2;
-      letter-spacing: 0.02em;
-      transition: all 0.15s ease;
-
-      &:hover {
-        transform: translateY(-0.5px);
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
-      }
+      letter-spacing: 0.015em;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
 
     .chip-icon {
