@@ -538,3 +538,40 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 640px) {
+  .finance-workspace-container {
+    padding: var(--space-12);
+    gap: var(--space-16);
+  }
+
+  .kpi-ribbon {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-10);
+  }
+
+  .kpi-card {
+    padding: var(--space-12);
+
+    .kpi-value {
+      font-size: 1.25rem;
+    }
+  }
+
+  .modal-backdrop {
+    padding: var(--space-12);
+  }
+
+  .modal-dialog {
+    max-block-size: 92dvh;
+  }
+
+  .modal-header,
+  .modal-footer {
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .modal-body {
+    padding: var(--space-16);
+  }
+}
