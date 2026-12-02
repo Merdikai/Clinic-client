@@ -336,12 +336,48 @@ h3 {
   }
 }
 
+/* Global Enterprise Data Table Polish (Light & Dark) */
+.mat-mdc-table {
+  background-color: var(--surface-card);
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.mat-mdc-header-row {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
+.mat-mdc-header-cell {
+  background-color: var(--surface-subtle) !important;
+  color: var(--text-muted) !important;
+  font-size: var(--text-12) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border-default) !important;
+}
+
+.mat-mdc-cell {
+  color: var(--text-primary);
+  border-bottom-color: var(--border-subtle) !important;
+}
+
+.mat-mdc-row {
+  transition: background-color 0.12s ease;
+
+  &:hover {
+    background-color: var(--surface-subtle);
+  }
+}
+
 /* Standardized Dialog Surface */
 .mat-mdc-dialog-container .mdc-dialog__surface {
   background-color: var(--surface-modal);
   border: 1px solid var(--border-default);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-hover);
 }
 
 .ehr-dialog-standard .mat-mdc-dialog-container {
