@@ -109,6 +109,18 @@ import { MatIconModule } from '@angular/material/icon';
     .header-actions:empty {
       display: none;
     }
+
+    @media (max-width: 640px) {
+      .ehr-page-header {
+        gap: var(--space-12);
+        padding-bottom: var(--space-12);
+        margin-bottom: var(--space-16);
+      }
+
+      .header-actions {
+        width: 100%;
+      }
+    }
   `]
 })
 export class PageHeaderComponent {
