@@ -293,3 +293,52 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 640px) {
+  .procedures-container {
+    padding: var(--space-12);
+    gap: var(--space-16);
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-10);
+  }
+
+  .metric-card {
+    padding: var(--space-12);
+
+    .metric-val {
+      font-size: 1.25rem;
+    }
+  }
+
+  .filters-card {
+    padding: var(--space-12);
+    gap: var(--space-10);
+
+    .search-field,
+    .filter-controls-row,
+    .filter-field {
+      min-inline-size: 0;
+      flex: 1 1 100%;
+    }
+  }
+
+  .modal-backdrop {
+    padding: var(--space-12);
+  }
+
+  .modal-dialog {
+    max-block-size: 92dvh;
+
+    .modal-header,
+    .modal-footer {
+      padding: var(--space-12) var(--space-16);
+    }
+
+    .modal-body {
+      padding: var(--space-16);
+    }
+  }
+}
