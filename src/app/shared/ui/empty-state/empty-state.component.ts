@@ -44,14 +44,13 @@ import { MatIconModule } from '@angular/material/icon';
       text-align: center;
       gap: var(--space-8);
       padding: var(--space-32) var(--space-24);
-      background-color: var(--surface-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-sm);
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      background-color: var(--surface-subtle);
+      border: 1px dashed var(--border-default);
+      border-radius: var(--radius-lg);
+      transition: border-color 0.2s ease;
 
       &:hover {
-        border-color: var(--border-default);
+        border-color: var(--border-control);
       }
     }
 
