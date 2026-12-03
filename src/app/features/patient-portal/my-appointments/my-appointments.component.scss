@@ -366,3 +366,23 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 640px) {
+  .patient-page-container {
+    padding: var(--space-12);
+    gap: var(--space-16);
+  }
+
+  .visit-card,
+  .records-card {
+    padding: var(--space-12);
+  }
+
+  .modal-body {
+    padding: var(--space-16);
+  }
+
+  .modal-actions {
+    padding: var(--space-12) var(--space-16);
+  }
+}

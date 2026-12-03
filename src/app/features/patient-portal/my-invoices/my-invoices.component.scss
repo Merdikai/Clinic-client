@@ -240,3 +240,27 @@
     padding: var(--space-16);
   }
 }
+
+@media (max-width: 640px) {
+  .invoices-container {
+    padding: var(--space-12);
+    gap: var(--space-16);
+  }
+
+  .invoices-card {
+    padding: var(--space-12);
+  }
+
+  .kpi-ribbon {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-10);
+  }
+
+  .modal-body {
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .modal-actions {
+    padding: var(--space-12) var(--space-16);
+  }
+}
