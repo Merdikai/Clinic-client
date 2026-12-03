@@ -816,6 +816,14 @@
   .kpi-card {
     padding: var(--space-12);
     gap: 2px;
+    min-inline-size: 0;
+  }
+
+  .kpi-label {
+    font-size: 10.5px;
+    letter-spacing: 0.02em;
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
 
   .kpi-icon {
@@ -823,6 +831,7 @@
     height: 26px;
     line-height: 26px;
     font-size: 15px;
+    flex-shrink: 0;
   }
 
   .kpi-val {
@@ -831,11 +840,13 @@
 
   .kpi-sub {
     font-size: 11px;
+    overflow-wrap: break-word;
   }
 
   .dash-panel {
     padding: var(--space-16);
     gap: var(--space-12);
+    min-inline-size: 0;
   }
 
   .panel-actions {
@@ -854,6 +865,17 @@
 
   .action-tile {
     padding: var(--space-10) var(--space-12);
+    min-inline-size: 0;
+  }
+
+  .tile-title {
+    font-size: 13px;
+    overflow-wrap: break-word;
+  }
+
+  .tile-desc {
+    font-size: 11px;
+    overflow-wrap: break-word;
   }
 
   .workflow-row {
@@ -861,6 +883,33 @@
     align-items: stretch;
     gap: var(--space-10);
     padding: var(--space-12);
+  }
+
+  .sbar-dl {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .semantic-banner > span {
+    min-inline-size: 0;
+  }
+
+  .mpi-matches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .drawer-breakdown-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+  }
+
+  .patient-summary-bar {
+    padding: var(--space-12) var(--space-16);
+    gap: var(--space-10);
+  }
+
+  .patient-name {
+    font-size: var(--text-16);
   }
 
   .modal-backdrop {
