@@ -519,3 +519,21 @@
   border-top: 1px solid var(--border-default);
   background-color: var(--surface-subtle);
 }
+
+@media (max-width: 640px) {
+  .kpi-grid,
+  .reports-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+  }
+
+  .report-card,
+  .modal-body {
+    padding: var(--space-16);
+  }
+
+  .modal-footer {
+    padding: var(--space-12) var(--space-16);
+    flex-wrap: wrap;
+  }
+}

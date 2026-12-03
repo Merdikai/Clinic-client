@@ -230,3 +230,19 @@
     grid-column: span 1;
   }
 }
+
+@media (max-width: 640px) {
+  .form-card {
+    padding: var(--space-16);
+  }
+
+  .footer-actions {
+    flex-wrap: wrap;
+    width: 100%;
+
+    > button,
+    > a {
+      flex: 1 1 auto;
+    }
+  }
+}
