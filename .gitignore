@@ -30,6 +30,7 @@ lerna-debug.log*
 # 3. Angular CLI & SASS Cache
 # ==========================================
 /.angular/
+/.angular/cache/
 .sass-cache/
 
 # ==========================================

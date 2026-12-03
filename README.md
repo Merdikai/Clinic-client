@@ -10,6 +10,8 @@
 [![Angular Material](https://img.shields.io/badge/UI-Angular%20Material%2022-3F51B5?style=for-the-badge&logo=materialdesign&logoColor=white)](https://material.angular.io/)
 [![Vitest](https://img.shields.io/badge/Tests-Vitest%20(25%2F25%20Pass)-FCC72B?style=for-the-badge&logo=vitest&logoColor=black)](https://vitest.dev/)
 [![Deep Dark Blue](https://img.shields.io/badge/Theme-Deep%20Dark%20Blue-0ea5e9?style=for-the-badge)](src/styles/_tokens.scss)
+[![Responsive](https://img.shields.io/badge/Layout-Mobile%20%26%20Tablet%20Ready-0284c7?style=for-the-badge)](src/styles/_responsive.scss)
+[![Live on Vercel](https://img.shields.io/badge/Deploy-Vercel%20Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://clinic-management-lake-eight.vercel.app)
 [![WCAG 2.1 AA](https://img.shields.io/badge/Accessibility-WCAG%202.1%20AA-0288D1?style=for-the-badge)](https://www.w3.org/WAI/WCAG21/quickref/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
@@ -38,7 +40,7 @@
 
 ## 🌟 Executive Overview
 
-**MediFlow Web Portal** is the official web client for the MediFlow Healthcare Information System. Built specifically for hospital staff and clinical specialists, it delivers a clutter-free, responsive, high-contrast, and fast interface across desktop and tablet form factors.
+**MediFlow Web Portal** is the official web client for the MediFlow Healthcare Information System. Built specifically for hospital staff and clinical specialists, it delivers a clutter-free, responsive, high-contrast, and fast interface across desktop, tablet, and mobile phone form factors.
 
 ### Architecture Highlights
 - **100% Standalone Angular 22:** Zero `NgModule` overhead; every component, directive, and pipe is standalone with direct dependency imports.
@@ -284,9 +286,11 @@ clinic-client/
 │   │   └── shell/                   # Application layout shell (Sidebar, Topbar)
 │   ├── assets/                      # Static branding and icons
 │   ├── environments/                # Environment configs (development, production)
-│   └── styles/                      # Global SCSS tokens and Angular Material theme
+│   └── styles/                      # Global SCSS tokens, Material theme & responsive rules
 │       ├── _tokens.scss             # Deep Dark Blue & Light CSS custom properties
-│       └── _material-theme.scss     # Angular Material M3 overrides
+│       ├── _material-theme.scss     # Angular Material M3 overrides
+│       └── _responsive.scss         # Mobile & tablet breakpoints, touch targets & dialogs
+├── vercel.json                      # Vercel SPA rewrite configuration
 ├── vitest.config.ts                 # Vitest runner configuration
 ├── angular.json                     # Angular CLI build configuration
 └── package.json                     # Dependencies & scripts
