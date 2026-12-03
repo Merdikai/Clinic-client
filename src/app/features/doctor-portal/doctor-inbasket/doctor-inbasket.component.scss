@@ -555,3 +555,13 @@
     gap: var(--space-8);
   }
 }
+
+@media (max-width: 640px) {
+  .preview-body {
+    padding: var(--space-16) !important;
+  }
+
+  .modal-footer {
+    padding: var(--space-12) var(--space-16) !important;
+  }
+}

@@ -139,3 +139,13 @@
     }
   }
 }
+
+@media (max-width: 640px) {
+  .patient-card {
+    padding: var(--space-12);
+  }
+
+  .vitals-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
