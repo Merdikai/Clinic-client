@@ -290,3 +290,25 @@
     padding: var(--space-16);
   }
 }
+
+@media (max-width: 640px) {
+  .handover-container {
+    padding: var(--space-12);
+    gap: var(--space-16);
+  }
+
+  .sbar-form-card {
+    .card-header {
+      padding: var(--space-12) var(--space-16);
+    }
+
+    .sbar-sections {
+      padding: var(--space-16);
+      gap: var(--space-12);
+    }
+
+    .sbar-box {
+      padding: var(--space-12);
+    }
+  }
+}

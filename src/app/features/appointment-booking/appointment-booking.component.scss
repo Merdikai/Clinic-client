@@ -116,3 +116,28 @@
     grid-column: span 1;
   }
 }
+
+@media (max-width: 640px) {
+  .appointment-booking-page,
+  .booking-form {
+    gap: var(--space-16);
+  }
+
+  .form-card {
+    padding: var(--space-16);
+  }
+
+  .patient-identity-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-footer {
+    flex-wrap: wrap;
+
+    > button,
+    > a {
+      flex: 1 1 auto;
+    }
+  }
+}

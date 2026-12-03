@@ -457,3 +457,23 @@
     border-block-start: 1px solid var(--border-subtle);
   }
 }
+
+@media (max-width: 640px) {
+  .schedule-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-dialog {
+    .modal-header {
+      padding: var(--space-12) var(--space-16);
+    }
+
+    .modal-body {
+      padding: var(--space-16);
+    }
+
+    .modal-footer {
+      flex-wrap: wrap;
+    }
+  }
+}
