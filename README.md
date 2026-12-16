@@ -50,8 +50,15 @@
 - **Real-Time SignalR WebSockets:** Live streaming of triage status transitions, critical panic lab values, emergency radiology orders, and cashier invoices.
 
 ### Live Cloud Deployment
-- **Live Portal:** [clinic-management-lake-eight.vercel.app](https://clinic-management-lake-eight.vercel.app) (Vercel CDN with SPA rewrites)
-- **Backend API:** [clinic-management-api-kitk.onrender.com](https://clinic-management-api-kitk.onrender.com) (Cross-origin HTTPS + SignalR)
+- **Website URL:** [https://clinic-management-lake-eight.vercel.app](https://clinic-management-lake-eight.vercel.app) (Vercel CDN with SPA rewrites)
+- **Backend API:** [https://clinic-management-api-kitk.onrender.com](https://clinic-management-api-kitk.onrender.com) (Cross-origin HTTPS + SignalR)
+- **Interactive API Docs:** [https://clinic-management-api-kitk.onrender.com/swagger](https://clinic-management-api-kitk.onrender.com/swagger)
+
+### 📘 9-Role Word User Guides (`.docx`)
+Complete client-friendly manuals with verified screenshots and button-by-button guides are available in the companion documentation folder:
+- [Admin Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/admin/Admin_Role_Documentation.docx) | [Doctor Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/doctor/Doctor_Role_Documentation.docx) | [Nurse Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/nurse/Nurse_Role_Documentation.docx)
+- [Receptionist Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/receptionist/Receptionist_Role_Documentation.docx) | [Pharmacist Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/pharmacist/Pharmacist_Role_Documentation.docx) | [Accountant Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/accountant/Accountant_Role_Documentation.docx)
+- [Lab Technician Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/lab_technician/LabTechnician_Role_Documentation.docx) | [Radiologist Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/radiologist/Radiologist_Role_Documentation.docx) | [Patient Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/patient/Patient_Role_Documentation.docx)
 
 ---
 
