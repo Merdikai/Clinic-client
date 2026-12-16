@@ -67,15 +67,15 @@ Complete plain-English user manuals with verified screenshots and button-by-butt
 
 | # | Role | Demo Username | Key Capabilities Covered | Verified Screens | Word User Guide (`.docx`) |
 |---|---|---|---|:---:|---|
-| **1** | **Admin** | `admin` | Governance, Staff Provisioning, PBAC Matrix, HIPAA Audit, Reports, Dark/Mobile UI | 16 | [Admin_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/admin/Admin_Role_Documentation.docx) |
-| **2** | **Doctor** | `dr.smith` | Consultations Queue, SOAP Encounter Modal, InBasket, EMR, Lab/Rad Orders, Delegations | 12 | [Doctor_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/doctor/Doctor_Role_Documentation.docx) |
-| **3** | **Nurse** | `nurse.joy` | Triage & Vitals Modal, Nursing Procedures, SBAR Shift Handover, Lab/Rad Tracking | 12 | [Nurse_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/nurse/Nurse_Role_Documentation.docx) |
-| **4** | **Receptionist** | `receptionist.clara` | Arrivals & Check-In, Appointment Booking, Patient Intake, Cashier & Shift Reconciliation | 9 | [Receptionist_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/receptionist/Receptionist_Role_Documentation.docx) |
-| **5** | **Pharmacist** | `pharmacist.sam` | Dispense Queue, Counter POS, Drug Formulary, Register Medicine, Requisitions, Controlled Audit | 9 | [Pharmacist_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/pharmacist/Pharmacist_Role_Documentation.docx) |
-| **6** | **Accountant** | `accountant.dave` | Invoices, Claims, Adjustments, Expenses, Petty Cash, Payroll, EOD Reconciliation, Reports | 12 | [Accountant_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/accountant/Accountant_Role_Documentation.docx) |
-| **7** | **Lab Technician** | `lab.tech` | All 7 LIMS Tabs (Worklist, Accession, Execution, Reagents, Requisitions, QC, Catalog) | 12 | [LabTechnician_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/lab_technician/LabTechnician_Role_Documentation.docx) |
-| **8** | **Radiologist** | `radiologist.ray` | All 6 RIS Tabs (Overview, Worklist, Image Viewer, Reports, Safety, Suites) + InBasket | 11 | [Radiologist_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/radiologist/Radiologist_Role_Documentation.docx) |
-| **9** | **Patient** | `patient.alice` | Patient Home, My Appointments, Self-Booking, Medical Record, Prescriptions, Invoices | 6 | [Patient_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/patient/Patient_Role_Documentation.docx) |
+| **1** | **Admin** | `admin` | Governance, Staff Provisioning, PBAC Matrix, HIPAA Audit, Reports, Dark/Mobile UI | 16 | [Admin_Role_Documentation.docx](project-documentation/admin/Admin_Role_Documentation.docx) |
+| **2** | **Doctor** | `dr.smith` | Consultations Queue, SOAP Encounter Modal, InBasket, EMR, Lab/Rad Orders, Delegations | 12 | [Doctor_Role_Documentation.docx](project-documentation/doctor/Doctor_Role_Documentation.docx) |
+| **3** | **Nurse** | `nurse.joy` | Triage & Vitals Modal, Nursing Procedures, SBAR Shift Handover, Lab/Rad Tracking | 12 | [Nurse_Role_Documentation.docx](project-documentation/nurse/Nurse_Role_Documentation.docx) |
+| **4** | **Receptionist** | `receptionist.clara` | Arrivals & Check-In, Appointment Booking, Patient Intake, Cashier & Shift Reconciliation | 9 | [Receptionist_Role_Documentation.docx](project-documentation/receptionist/Receptionist_Role_Documentation.docx) |
+| **5** | **Pharmacist** | `pharmacist.sam` | Dispense Queue, Counter POS, Drug Formulary, Register Medicine, Requisitions, Controlled Audit | 9 | [Pharmacist_Role_Documentation.docx](project-documentation/pharmacist/Pharmacist_Role_Documentation.docx) |
+| **6** | **Accountant** | `accountant.dave` | Invoices, Claims, Adjustments, Expenses, Petty Cash, Payroll, EOD Reconciliation, Reports | 12 | [Accountant_Role_Documentation.docx](project-documentation/accountant/Accountant_Role_Documentation.docx) |
+| **7** | **Lab Technician** | `lab.tech` | All 7 LIMS Tabs (Worklist, Accession, Execution, Reagents, Requisitions, QC, Catalog) | 12 | [LabTechnician_Role_Documentation.docx](project-documentation/lab_technician/LabTechnician_Role_Documentation.docx) |
+| **8** | **Radiologist** | `radiologist.ray` | All 6 RIS Tabs (Overview, Worklist, Image Viewer, Reports, Safety, Suites) + InBasket | 11 | [Radiologist_Role_Documentation.docx](project-documentation/radiologist/Radiologist_Role_Documentation.docx) |
+| **9** | **Patient** | `patient.alice` | Patient Home, My Appointments, Self-Booking, Medical Record, Prescriptions, Invoices | 6 | [Patient_Role_Documentation.docx](project-documentation/patient/Patient_Role_Documentation.docx) |
 
 ---
 
@@ -99,12 +99,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Multi-role shift rostering, PBAC permission matrix, staff provisioning, HIPAA audit trail, Light & Deep Dark Blue themes, and responsive mobile layout.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/admin/screenshots/04_admin_dashboard_light.png" alt="Admin Dashboard Light" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/admin/screenshots/05_admin_dashboard_dark.png" alt="Admin Dashboard Dark Blue" width="49%" />
+  <img src="project-documentation/admin/screenshots/04_admin_dashboard_light.png" alt="Admin Dashboard Light" width="49%" />
+  <img src="project-documentation/admin/screenshots/05_admin_dashboard_dark.png" alt="Admin Dashboard Dark Blue" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/admin/screenshots/11_admin_pbac_matrix.png" alt="Admin PBAC Permission Matrix" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/admin/screenshots/12_admin_hipaa_audit.png" alt="Admin HIPAA Audit Trail" width="49%" />
+  <img src="project-documentation/admin/screenshots/11_admin_pbac_matrix.png" alt="Admin PBAC Permission Matrix" width="49%" />
+  <img src="project-documentation/admin/screenshots/12_admin_hipaa_audit.png" alt="Admin HIPAA Audit Trail" width="49%" />
 </div>
 
 ---
@@ -113,12 +113,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Real-time consultation queue, structured SOAP Clinical Encounter modal (vitals, ICD-10 diagnosis, e-prescriptions, lab & imaging orders), and Physician InBasket.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/doctor/screenshots/01_doctor_dashboard.png" alt="Doctor Dashboard" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/doctor/screenshots/03_doctor_soap_encounter_modal.png" alt="Doctor SOAP Clinical Encounter Modal" width="49%" />
+  <img src="project-documentation/doctor/screenshots/01_doctor_dashboard.png" alt="Doctor Dashboard" width="49%" />
+  <img src="project-documentation/doctor/screenshots/03_doctor_soap_encounter_modal.png" alt="Doctor SOAP Clinical Encounter Modal" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/doctor/screenshots/04_doctor_inbasket.png" alt="Doctor InBasket" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/doctor/screenshots/07_doctor_patient_emr_detail.png" alt="Patient EMR Chart" width="49%" />
+  <img src="project-documentation/doctor/screenshots/04_doctor_inbasket.png" alt="Doctor InBasket" width="49%" />
+  <img src="project-documentation/doctor/screenshots/07_doctor_patient_emr_detail.png" alt="Patient EMR Chart" width="49%" />
 </div>
 
 ---
@@ -127,12 +127,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Emergency triage vitals capture (BP, HR, SpO2, Temp), nursing procedure execution, and structured SBAR shift handover.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/nurse/screenshots/01_nurse_dashboard.png" alt="Nurse Dashboard" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/nurse/screenshots/02_nurse_triage_vitals_modal.png" alt="Nurse Triage & Vitals Modal" width="49%" />
+  <img src="project-documentation/nurse/screenshots/01_nurse_dashboard.png" alt="Nurse Dashboard" width="49%" />
+  <img src="project-documentation/nurse/screenshots/02_nurse_triage_vitals_modal.png" alt="Nurse Triage & Vitals Modal" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/nurse/screenshots/07_nurse_procedures.png" alt="Nursing Procedures" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/nurse/screenshots/08_nurse_shift_handover.png" alt="Nurse SBAR Shift Handover" width="49%" />
+  <img src="project-documentation/nurse/screenshots/07_nurse_procedures.png" alt="Nursing Procedures" width="49%" />
+  <img src="project-documentation/nurse/screenshots/08_nurse_shift_handover.png" alt="Nurse SBAR Shift Handover" width="49%" />
 </div>
 
 ---
@@ -141,12 +141,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Patient intake registration, appointment booking wizard, check-in queue management, and front-desk billing & shift reconciliation.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/receptionist/screenshots/01_receptionist_dashboard.png" alt="Receptionist Dashboard" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/receptionist/screenshots/02_receptionist_appointments.png" alt="Receptionist Appointments & Check-In" width="49%" />
+  <img src="project-documentation/receptionist/screenshots/01_receptionist_dashboard.png" alt="Receptionist Dashboard" width="49%" />
+  <img src="project-documentation/receptionist/screenshots/02_receptionist_appointments.png" alt="Receptionist Appointments & Check-In" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/receptionist/screenshots/03_receptionist_book_appointment.png" alt="Book Appointment Wizard" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/receptionist/screenshots/08_receptionist_billing_reconciliation.png" alt="Receptionist Shift Reconciliation" width="49%" />
+  <img src="project-documentation/receptionist/screenshots/03_receptionist_book_appointment.png" alt="Book Appointment Wizard" width="49%" />
+  <img src="project-documentation/receptionist/screenshots/08_receptionist_billing_reconciliation.png" alt="Receptionist Shift Reconciliation" width="49%" />
 </div>
 
 ---
@@ -155,12 +155,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Live prescription dispense queue, Counter Point-of-Sale (POS), Drug Formulary management, medicine registration, and Controlled Substances Safe Audit.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/pharmacist/screenshots/02_pharmacist_dispense_queue.png" alt="Pharmacist Dispense Queue" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/pharmacist/screenshots/03_pharmacist_counter_pos.png" alt="Pharmacy Counter POS" width="49%" />
+  <img src="project-documentation/pharmacist/screenshots/02_pharmacist_dispense_queue.png" alt="Pharmacist Dispense Queue" width="49%" />
+  <img src="project-documentation/pharmacist/screenshots/03_pharmacist_counter_pos.png" alt="Pharmacy Counter POS" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/pharmacist/screenshots/04_pharmacist_formulary.png" alt="Drug Formulary" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/pharmacist/screenshots/07_pharmacist_controlled_audit.png" alt="Controlled Substances Safe Audit" width="49%" />
+  <img src="project-documentation/pharmacist/screenshots/04_pharmacist_formulary.png" alt="Drug Formulary" width="49%" />
+  <img src="project-documentation/pharmacist/screenshots/07_pharmacist_controlled_audit.png" alt="Controlled Substances Safe Audit" width="49%" />
 </div>
 
 ---
@@ -169,12 +169,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Complete financial control center: Invoices, Insurance Claims, Adjustments, Expenses, Petty Cash, Staff Payroll, End-of-Day Reconciliation, and Financial Reports.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/accountant/screenshots/01_accountant_dashboard.png" alt="Accountant Dashboard" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/accountant/screenshots/02_accountant_billing_invoices.png" alt="Accountant Invoices Ledger" width="49%" />
+  <img src="project-documentation/accountant/screenshots/01_accountant_dashboard.png" alt="Accountant Dashboard" width="49%" />
+  <img src="project-documentation/accountant/screenshots/02_accountant_billing_invoices.png" alt="Accountant Invoices Ledger" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/accountant/screenshots/04_accountant_billing_claims.png" alt="Insurance Claims Clearinghouse" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/accountant/screenshots/10_accountant_reports.png" alt="Financial & Revenue Reports" width="49%" />
+  <img src="project-documentation/accountant/screenshots/04_accountant_billing_claims.png" alt="Insurance Claims Clearinghouse" width="49%" />
+  <img src="project-documentation/accountant/screenshots/10_accountant_reports.png" alt="Financial & Revenue Reports" width="49%" />
 </div>
 
 ---
@@ -183,12 +183,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Full 7-tab LIMS workflow: Orders Worklist, Sample Accessioning, Result Execution, Reagents Inventory, Stock Requisitions, Equipment QC, and Test Catalog.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/lab_technician/screenshots/01_lab_dashboard.png" alt="Lab Dashboard" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/lab_technician/screenshots/02_lab_worklist_tab.png" alt="Lab Worklist Tab" width="49%" />
+  <img src="project-documentation/lab_technician/screenshots/01_lab_dashboard.png" alt="Lab Dashboard" width="49%" />
+  <img src="project-documentation/lab_technician/screenshots/02_lab_worklist_tab.png" alt="Lab Worklist Tab" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/lab_technician/screenshots/04_lab_accession_tab.png" alt="Lab Sample Accessioning" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/lab_technician/screenshots/05_lab_execution_tab.png" alt="Lab Result Execution" width="49%" />
+  <img src="project-documentation/lab_technician/screenshots/04_lab_accession_tab.png" alt="Lab Sample Accessioning" width="49%" />
+  <img src="project-documentation/lab_technician/screenshots/05_lab_execution_tab.png" alt="Lab Result Execution" width="49%" />
 </div>
 
 ---
@@ -197,12 +197,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Full 6-tab RIS & Web-PACS workflow: Overview, Modality Worklist, Diagnostic Image Viewer, Structured Reporting, Radiation Safety, and Imaging Suites.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/radiologist/screenshots/01_radiologist_dashboard.png" alt="Radiology Dashboard" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/radiologist/screenshots/06_radiologist_viewer_tab.png" alt="Radiology Image Viewer" width="49%" />
+  <img src="project-documentation/radiologist/screenshots/01_radiologist_dashboard.png" alt="Radiology Dashboard" width="49%" />
+  <img src="project-documentation/radiologist/screenshots/06_radiologist_viewer_tab.png" alt="Radiology Image Viewer" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/radiologist/screenshots/07_radiologist_reports_tab.png" alt="Radiology Diagnostic Reports" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/radiologist/screenshots/08_radiologist_safety_tab.png" alt="Radiation Safety & Compliance" width="49%" />
+  <img src="project-documentation/radiologist/screenshots/07_radiologist_reports_tab.png" alt="Radiology Diagnostic Reports" width="49%" />
+  <img src="project-documentation/radiologist/screenshots/08_radiologist_safety_tab.png" alt="Radiation Safety & Compliance" width="49%" />
 </div>
 
 ---
@@ -211,12 +211,12 @@ All screenshots below are freshly captured from the live application and verifie
 > Self-service patient portal for booking appointments, viewing released lab and radiology results, checking active prescriptions, and reviewing clinic invoices.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/patient/screenshots/01_patient_portal_home.png" alt="Patient Portal Home" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/patient/screenshots/04_patient_medical_file.png" alt="Patient Medical Record" width="49%" />
+  <img src="project-documentation/patient/screenshots/01_patient_portal_home.png" alt="Patient Portal Home" width="49%" />
+  <img src="project-documentation/patient/screenshots/04_patient_medical_file.png" alt="Patient Medical Record" width="49%" />
 </div>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/patient/screenshots/05_patient_prescriptions.png" alt="Patient Prescriptions" width="49%" />
-  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/patient/screenshots/06_patient_invoices.png" alt="Patient Invoices" width="49%" />
+  <img src="project-documentation/patient/screenshots/05_patient_prescriptions.png" alt="Patient Prescriptions" width="49%" />
+  <img src="project-documentation/patient/screenshots/06_patient_invoices.png" alt="Patient Invoices" width="49%" />
 </div>
 
 ---
