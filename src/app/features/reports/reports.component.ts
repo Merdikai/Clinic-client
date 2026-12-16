@@ -19,6 +19,7 @@ import {
 import { DashboardSummary } from '../../services/dashboard.service';
 import { ReceptionService } from '../../services/reception.service';
 import { FinanceService } from '../../services/finance.service';
+import { AuthService } from '../../services/auth.service';
 import { LiveSyncService } from '../../services/live-sync.service';
 import { DailyCashReconciliation, VisitorInquiry } from '../../models/reception.model';
 import { FinanceDashboardMetrics } from '../../models/finance.model';
@@ -57,6 +58,7 @@ export class ReportsComponent implements OnInit {
   private readonly reportService = inject(ReportService);
   private readonly receptionService = inject(ReceptionService);
   private readonly financeService = inject(FinanceService);
+  private readonly authService = inject(AuthService);
   private readonly liveSync = inject(LiveSyncService);
   private readonly toast = inject(ToastService);
 
@@ -177,16 +179,21 @@ export class ReportsComponent implements OnInit {
       }
     });
 
-    this.receptionService.getInquiries().subscribe({
-      next: (items) => {
-        this.inquiries.set(items || []);
-        this.inquiriesLoading.set(false);
-      },
-      error: () => {
-        this.inquiries.set([]);
-        this.inquiriesLoading.set(false);
-      }
-    });
+    if (this.authService.hasAnyRole(['Admin', 'Receptionist'])) {
+      this.receptionService.getInquiries().subscribe({
+        next: (items) => {
+          this.inquiries.set(items || []);
+          this.inquiriesLoading.set(false);
+        },
+        error: () => {
+          this.inquiries.set([]);
+          this.inquiriesLoading.set(false);
+        }
+      });
+    } else {
+      this.inquiries.set([]);
+      this.inquiriesLoading.set(false);
+    }
   }
 
   onDateChange(newDate: Date): void {
