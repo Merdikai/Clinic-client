@@ -373,7 +373,7 @@ export class BillingComponent implements OnInit {
       takeUntilDestroyed()
     ).subscribe(() => {
       this.billingStore.loadInvoices();
-      if (!this.isPharmacist() && !this.isLabTech()) {
+      if (this.canManageAccounting()) {
         this.loadFinanceMetrics();
         this.loadClaims();
         this.loadAdjustments();
@@ -404,13 +404,15 @@ export class BillingComponent implements OnInit {
       }
     });
 
-    if (!this.isPharmacist() && !this.isLabTech()) {
+    if (this.canManageAccounting()) {
       this.loadFinanceMetrics();
       this.loadClaims();
       this.loadAdjustments();
       this.loadExpenses();
       this.loadPettyCash();
       this.loadPayroll();
+    }
+    if (!this.isPharmacist() && !this.isLabTech()) {
       this.loadReconciliations();
     }
   }

@@ -357,38 +357,47 @@ export class DoctorInbasketComponent implements OnInit {
 
   loadInbasket() {
     this.isLoading.set(true);
+    const radiologistOnly = this.isRadiologist() && !this.isDoctor() && !this.isAdmin();
 
-    this.labService.getOrders(1, 100).subscribe({
-      next: (res: PagedResponse<LabOrder> | LabOrder[]) => {
-        const list = Array.isArray(res) ? res : (res?.items ?? []);
-        this.labOrders.set(list);
-        this.isLoading.set(false);
-      },
-      error: () => this.isLoading.set(false)
-    });
+    if (!radiologistOnly) {
+      this.labService.getOrders(1, 100).subscribe({
+        next: (res: PagedResponse<LabOrder> | LabOrder[]) => {
+          const list = Array.isArray(res) ? res : (res?.items ?? []);
+          this.labOrders.set(list);
+          this.isLoading.set(false);
+        },
+        error: () => this.isLoading.set(false)
+      });
+
+      this.nursingService.getProcedures().subscribe({
+        next: (procs) => this.nursingProcedures.set(procs || []),
+        error: () => this.nursingProcedures.set([])
+      });
+
+      this.appointmentService.getAll(1, 100).subscribe({
+        next: (res: PagedResponse<Appointment> | Appointment[]) => {
+          this.appointments.set(Array.isArray(res) ? res : (res?.items ?? []));
+        },
+        error: () => this.appointments.set([])
+      });
+
+      this.prescriptionService.getAll().subscribe({
+        next: (res: PagedResponse<Prescription> | Prescription[]) => {
+          this.prescriptions.set(Array.isArray(res) ? res : (res?.items ?? []));
+        },
+        error: () => this.prescriptions.set([])
+      });
+    }
 
     this.radiologyService.getOrders().subscribe({
-      next: (orders) => this.radiologyOrders.set(orders || []),
-      error: () => this.radiologyOrders.set([])
-    });
-
-    this.nursingService.getProcedures().subscribe({
-      next: (procs) => this.nursingProcedures.set(procs || []),
-      error: () => this.nursingProcedures.set([])
-    });
-
-    this.appointmentService.getAll(1, 100).subscribe({
-      next: (res: PagedResponse<Appointment> | Appointment[]) => {
-        this.appointments.set(Array.isArray(res) ? res : (res?.items ?? []));
+      next: (orders) => {
+        this.radiologyOrders.set(orders || []);
+        if (radiologistOnly) this.isLoading.set(false);
       },
-      error: () => this.appointments.set([])
-    });
-
-    this.prescriptionService.getAll().subscribe({
-      next: (res: PagedResponse<Prescription> | Prescription[]) => {
-        this.prescriptions.set(Array.isArray(res) ? res : (res?.items ?? []));
-      },
-      error: () => this.prescriptions.set([])
+      error: () => {
+        this.radiologyOrders.set([]);
+        if (radiologistOnly) this.isLoading.set(false);
+      }
     });
 
     this.patientService.getAll(1, 100).subscribe({
