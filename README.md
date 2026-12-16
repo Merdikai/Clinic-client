@@ -1,4 +1,4 @@
-# 🏥 MediFlow Web Portal — Enterprise Clinical EHR & HIS Client
+# 🏥 CliniCare Web Portal — Enterprise Clinical EHR & HIS Client
 
 <div align="center">
 
@@ -11,15 +11,24 @@
 [![Vitest](https://img.shields.io/badge/Tests-Vitest%20(25%2F25%20Pass)-FCC72B?style=for-the-badge&logo=vitest&logoColor=black)](https://vitest.dev/)
 [![Deep Dark Blue](https://img.shields.io/badge/Theme-Deep%20Dark%20Blue-0ea5e9?style=for-the-badge)](src/styles/_tokens.scss)
 [![Responsive](https://img.shields.io/badge/Layout-Mobile%20%26%20Tablet%20Ready-0284c7?style=for-the-badge)](src/styles/_responsive.scss)
-[![Live on Vercel](https://img.shields.io/badge/Deploy-Vercel%20Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://clinic-management-lake-eight.vercel.app)
+[![Live Website](https://img.shields.io/badge/Website-Vercel%20Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://clinic-management-lake-eight.vercel.app)
+[![Live API](https://img.shields.io/badge/Backend%20API-Render%20Live-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://clinic-management-api-kitk.onrender.com)
 [![WCAG 2.1 AA](https://img.shields.io/badge/Accessibility-WCAG%202.1%20AA-0288D1?style=for-the-badge)](https://www.w3.org/WAI/WCAG21/quickref/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 <p align="center">
-  <b>Medical-Grade, High-Performance Single Page Application (SPA) for Healthcare Professionals.</b>
+  <b>Medical-Grade, High-Performance Single Page Application (SPA) for Healthcare Professionals &amp; Patients.</b>
   <br />
-  Featuring <b>Zoneless Change Detection</b>, <b>Angular 22 Signals</b>, <b>NgRx SignalStore</b>, and <b>Deep Dark Blue (Midnight Slate) Theme</b>.
+  Featuring <b>Zoneless Change Detection</b>, <b>Angular 22 Signals</b>, <b>NgRx SignalStore</b>, and <b>Light + Deep Dark Blue Themes</b>.
 </p>
+
+### 🌐 Live Production Links
+| Service | Live URL | Description |
+|---|---|---|
+| **Website URL (Web Portal)** | **[https://clinic-management-lake-eight.vercel.app](https://clinic-management-lake-eight.vercel.app)** | Live Angular 22 clinical portal (Desktop, Tablet & Mobile) |
+| **Backend API** | **[https://clinic-management-api-kitk.onrender.com](https://clinic-management-api-kitk.onrender.com)** | Live .NET 10 REST API & SignalR WebSocket Hub |
+| **API Explorer (Swagger)** | **[https://clinic-management-api-kitk.onrender.com/swagger](https://clinic-management-api-kitk.onrender.com/swagger)** | Interactive OpenAPI endpoint documentation |
+| **Backend & Docs Repo** | **[Merdikai/ClinicManagementSystem](https://github.com/Merdikai/ClinicManagementSystem)** | .NET 10 Web API, PostgreSQL & 9 Role Word Guides |
 
 </div>
 
@@ -27,200 +36,197 @@
 
 ## 📋 Table of Contents
 1. [Executive Overview](#-executive-overview)
-2. [Dual Theme System (Deep Dark Blue & Light)](#-dual-theme-system-deep-dark-blue--light)
-3. [9 Dedicated Role Dashboards Showcase](#-9-dedicated-role-dashboards-showcase)
-4. [The 4 Core Enterprise UI Design Patterns](#-the-4-core-enterprise-ui-design-patterns)
-5. [Frontend Architecture & State Management](#-frontend-architecture--state-management)
-6. [Component & Directory Structure](#-component--directory-structure)
-7. [Getting Started & Local Development](#-getting-started--local-development)
-8. [Automated Testing with Vitest](#-automated-testing-with-vitest)
-9. [Companion Backend API](#-companion-backend-api)
+2. [9-Role Word User Guides (.docx)](#-9-role-word-user-guides-docx)
+3. [Dual Theme System (Light & Deep Dark Blue)](#-dual-theme-system-light--deep-dark-blue)
+4. [Visual UI & 9-Role Cockpit Showcase](#-visual-ui--9-role-cockpit-showcase)
+5. [The 4 Core Enterprise UI Design Patterns](#-the-4-core-enterprise-ui-design-patterns)
+6. [Frontend Architecture & State Management](#-frontend-architecture--state-management)
+7. [Component & Directory Structure](#-component--directory-structure)
+8. [Getting Started & Local Development](#-getting-started--local-development)
+9. [Automated Testing with Vitest](#-automated-testing-with-vitest)
+10. [Companion Backend API](#-companion-backend-api)
 
 ---
 
 ## 🌟 Executive Overview
 
-**MediFlow Web Portal** is the official web client for the MediFlow Healthcare Information System. Built specifically for hospital staff and clinical specialists, it delivers a clutter-free, responsive, high-contrast, and fast interface across desktop, tablet, and mobile phone form factors.
+**CliniCare Web Portal** is the official frontend client for the CliniCare Clinic Management System. Built specifically for hospital staff, specialists, and patients, it delivers a clutter-free, responsive, high-contrast, and fast interface across desktop, tablet, and mobile phone form factors.
 
 ### Architecture Highlights
 - **100% Standalone Angular 22:** Zero `NgModule` overhead; every component, directive, and pipe is standalone with direct dependency imports.
-- **Zoneless Change Detection:** Employs `provideExperimentalZonelessChangeDetection()` for instantaneous UI rendering, minimal memory consumption, and zero zone.js monkey-patching.
-- **Signal-Based Reactivity:** All view bindings and asynchronous states are driven by reactive Signals (`signal()`, `computed()`, and `effect()`).
-- **NgRx SignalStore:** Enterprise-scale declarative state management with composable features (`withState`, `withComputed`, `withMethods`).
-- **Real-Time SignalR WebSockets:** Live streaming of triage status transitions, critical panic lab values, emergency radiology orders, and cashier invoices.
-
-### Live Cloud Deployment
-- **Website URL:** [https://clinic-management-lake-eight.vercel.app](https://clinic-management-lake-eight.vercel.app) (Vercel CDN with SPA rewrites)
-- **Backend API:** [https://clinic-management-api-kitk.onrender.com](https://clinic-management-api-kitk.onrender.com) (Cross-origin HTTPS + SignalR)
-- **Interactive API Docs:** [https://clinic-management-api-kitk.onrender.com/swagger](https://clinic-management-api-kitk.onrender.com/swagger)
-
-### 📘 9-Role Word User Guides (`.docx`)
-Complete client-friendly manuals with verified screenshots and button-by-button guides are available in the companion documentation folder:
-- [Admin Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/admin/Admin_Role_Documentation.docx) | [Doctor Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/doctor/Doctor_Role_Documentation.docx) | [Nurse Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/nurse/Nurse_Role_Documentation.docx)
-- [Receptionist Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/receptionist/Receptionist_Role_Documentation.docx) | [Pharmacist Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/pharmacist/Pharmacist_Role_Documentation.docx) | [Accountant Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/accountant/Accountant_Role_Documentation.docx)
-- [Lab Technician Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/lab_technician/LabTechnician_Role_Documentation.docx) | [Radiologist Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/radiologist/Radiologist_Role_Documentation.docx) | [Patient Guide](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/patient/Patient_Role_Documentation.docx)
+- **Zoneless Change Detection:** Employs `provideExperimentalZonelessChangeDetection()` for instantaneous UI rendering and minimal memory footprint.
+- **Signal-Based Reactivity & NgRx SignalStore:** Declarative state management (`signal()`, `computed()`, `withState`, `withMethods`) across all 9 clinical portals.
+- **Real-Time SignalR WebSockets:** Live streaming of triage status transitions, critical lab alerts, STAT radiology orders, and billing settlements.
+- **Role-Gated RBAC UI:** Every view and sidebar link enforces strict role-based permissions with zero unauthorized API calls.
 
 ---
 
-## 🎨 Dual Theme System (Deep Dark Blue & Light)
+## 📘 9-Role Word User Guides (`.docx`)
 
-MediFlow features full theme switching between a medical-grade **Clean Light Theme** and a sleek **Deep Dark Blue (Midnight Slate)** theme:
+Complete plain-English user manuals with verified screenshots and button-by-button explanations for every role are hosted in the companion documentation folder:
 
-### Deep Dark Blue Theme Tokens
+| # | Role | Demo Username | Key Capabilities Covered | Verified Screens | Word User Guide (`.docx`) |
+|---|---|---|---|:---:|---|
+| **1** | **Admin** | `admin` | Governance, Staff Provisioning, PBAC Matrix, HIPAA Audit, Reports, Dark/Mobile UI | 16 | [Admin_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/admin/Admin_Role_Documentation.docx) |
+| **2** | **Doctor** | `dr.smith` | Consultations Queue, SOAP Encounter Modal, InBasket, EMR, Lab/Rad Orders, Delegations | 12 | [Doctor_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/doctor/Doctor_Role_Documentation.docx) |
+| **3** | **Nurse** | `nurse.joy` | Triage & Vitals Modal, Nursing Procedures, SBAR Shift Handover, Lab/Rad Tracking | 12 | [Nurse_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/nurse/Nurse_Role_Documentation.docx) |
+| **4** | **Receptionist** | `receptionist.clara` | Arrivals & Check-In, Appointment Booking, Patient Intake, Cashier & Shift Reconciliation | 9 | [Receptionist_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/receptionist/Receptionist_Role_Documentation.docx) |
+| **5** | **Pharmacist** | `pharmacist.sam` | Dispense Queue, Counter POS, Drug Formulary, Register Medicine, Requisitions, Controlled Audit | 9 | [Pharmacist_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/pharmacist/Pharmacist_Role_Documentation.docx) |
+| **6** | **Accountant** | `accountant.dave` | Invoices, Claims, Adjustments, Expenses, Petty Cash, Payroll, EOD Reconciliation, Reports | 12 | [Accountant_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/accountant/Accountant_Role_Documentation.docx) |
+| **7** | **Lab Technician** | `lab.tech` | All 7 LIMS Tabs (Worklist, Accession, Execution, Reagents, Requisitions, QC, Catalog) | 12 | [LabTechnician_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/lab_technician/LabTechnician_Role_Documentation.docx) |
+| **8** | **Radiologist** | `radiologist.ray` | All 6 RIS Tabs (Overview, Worklist, Image Viewer, Reports, Safety, Suites) + InBasket | 11 | [Radiologist_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/radiologist/Radiologist_Role_Documentation.docx) |
+| **9** | **Patient** | `patient.alice` | Patient Home, My Appointments, Self-Booking, Medical Record, Prescriptions, Invoices | 6 | [Patient_Role_Documentation.docx](https://github.com/Merdikai/ClinicManagementSystem/blob/main/project-documentation/patient/Patient_Role_Documentation.docx) |
+
+---
+
+## 🎨 Dual Theme System (Light & Deep Dark Blue)
+
+CliniCare features full theme switching between a medical-grade **Clean Light Theme** and a sleek **Deep Dark Blue (Midnight Slate)** theme:
+
 - **Canvas Base:** `#0a0f1d` (Rich Midnight)
 - **Layer 1 Surface (Sidebars, Toolbars):** `#0f172a` (Slate Dark Blue)
 - **Layer 2 Container (Cards, Tables, Modals):** `#17233f` (Deep Midnight Container)
 - **High-Contrast Accents:** `#38bdf8` (Medical Sky Blue)
 - **Crisp Borders:** `#1e3a5f` (Subtle Blue-Tinted Borders)
-- *Strictly avoids muddy grays, dark browns, or washed-out tones.*
-
-### Side-by-Side Theme Previews
-
-| Clinical View | Light Mode | Deep Dark Blue Mode |
-|---|---|---|
-| **Doctor Cockpit** | <img src="screenshots/roles/doctor/01_clinical_cockpit_light.png" width="400" /> | <img src="screenshots/roles/doctor/01_clinical_cockpit_dark.png" width="400" /> |
-| **Nurse Triage Desk** | <img src="screenshots/roles/nurse/01_nurse_dashboard_light_mode.png" width="400" /> | <img src="screenshots/roles/nurse/03_nurse_dashboard_dark_mode.png" width="400" /> |
-| **Admin Cockpit** | <img src="screenshots/roles/admin/01-admin-dashboard-overview-light.png" width="400" /> | <img src="screenshots/roles/admin/02-admin-dashboard-overview-dark.png" width="400" /> |
-| **Financial Cockpit** | <img src="screenshots/roles/accountant/01_financial_cockpit_dashboard_light.png" width="400" /> | <img src="screenshots/roles/accountant/01_financial_cockpit_dashboard_dark.png" width="400" /> |
-| **PIS Pharmacy Cockpit** | <img src="screenshots/roles/pharmacist/01_dispensary_cockpit_light.png" width="400" /> | <img src="screenshots/roles/pharmacist/01_dispensary_cockpit_dark.png" width="400" /> |
-| **LIMS Lab Cockpit** | <img src="screenshots/roles/lab-technician/01_lims_cockpit_dashboard_light.png" width="400" /> | <img src="screenshots/roles/lab-technician/01_lims_cockpit_dashboard_dark.png" width="400" /> |
-| **RIS Radiology Worklist**| <img src="screenshots/roles/radiologist/02_radiology_dashboard_worklist_and_equipment_light.png" width="400" /> | <img src="screenshots/roles/radiologist/01_radiology_dashboard_cockpit_dark.png" width="400" /> |
-| **Receptionist Arrival Desk**| <img src="screenshots/roles/receptionist/01_receptionist_dashboard_light.png" width="400" /> | <img src="screenshots/roles/receptionist/02_receptionist_dashboard_dark.png" width="400" /> |
 
 ---
 
-## 🖥️ 9 Dedicated Role Dashboards Showcase
+## 🖥️ Visual UI & 9-Role Cockpit Showcase
 
-Every healthcare role in MediFlow has a bespoke, database-backed operational cockpit with zero placeholder widgets:
+All screenshots below are freshly captured from the live application and verified with **zero console or API errors**:
 
-### 1. Medical Doctor
-- **Real-Time Patient Consultation Queue:** Shows waiting, in-consultation, and completed patients with triage acuity flags.
-- **SOAP Clinical Encounter Documentation:** Fast tabbed entry for Subjective, Objective, Assessment, and Plan notes.
-- **Integrated Diagnostic Orders:** One-click generation of laboratory panels and diagnostic imaging requisitions.
+### 1. Hospital Administration & Governance (`Admin`)
+> Multi-role shift rostering, PBAC permission matrix, staff provisioning, HIPAA audit trail, Light & Deep Dark Blue themes, and responsive mobile layout.
 
 <div align="center">
-  <img src="screenshots/roles/doctor/03_soap_encounter_modal_top_light.png" alt="Doctor SOAP Encounter Documentation" width="95%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/admin/screenshots/04_admin_dashboard_light.png" alt="Admin Dashboard Light" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/admin/screenshots/05_admin_dashboard_dark.png" alt="Admin Dashboard Dark Blue" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/admin/screenshots/11_admin_pbac_matrix.png" alt="Admin PBAC Permission Matrix" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/admin/screenshots/12_admin_hipaa_audit.png" alt="Admin HIPAA Audit Trail" width="49%" />
 </div>
 
 ---
 
-### 2. Clinical Nurse
-- **Emergency Severity Index (ESI) Triage:** Visual classification with color-coded severity badges (Resuscitation, Emergent, Urgent, Non-Urgent).
-- **Live Vital Signs Telemetry:** Systolic/Diastolic BP, Heart Rate, SpO2, Respiratory Rate, and Temperature with threshold validation.
+### 2. Medical Doctor & Clinical Cockpit (`Doctor`)
+> Real-time consultation queue, structured SOAP Clinical Encounter modal (vitals, ICD-10 diagnosis, e-prescriptions, lab & imaging orders), and Physician InBasket.
 
 <div align="center">
-  <img src="screenshots/roles/nurse/02_nurse_dashboard_triage_modal_light.png" alt="Nurse Triage Assessment Modal" width="95%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/doctor/screenshots/01_doctor_dashboard.png" alt="Doctor Dashboard" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/doctor/screenshots/03_doctor_soap_encounter_modal.png" alt="Doctor SOAP Clinical Encounter Modal" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/doctor/screenshots/04_doctor_inbasket.png" alt="Doctor InBasket" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/doctor/screenshots/07_doctor_patient_emr_detail.png" alt="Patient EMR Chart" width="49%" />
 </div>
 
 ---
 
-### 3. Hospital Administration & Governance
-- **Multi-Role Shift Rostering:** Calendar grid for scheduling and clock-in auditing across all medical departments.
-- **PBAC Security Matrix:** Visual configuration of role policies and duty coverage delegations.
-- **Immutable HIPAA Audit Trail:** Real-time stream of all electronic protected health information (ePHI) access events.
+### 3. Clinical Nurse Triage Desk (`Nurse`)
+> Emergency triage vitals capture (BP, HR, SpO2, Temp), nursing procedure execution, and structured SBAR shift handover.
 
 <div align="center">
-  <img src="screenshots/roles/admin/07-admin-pbac-permission-matrix-doctor-light.png" alt="Admin PBAC Permission Matrix" width="48%" />
-  <img src="screenshots/roles/admin/13-admin-multi-role-shift-rostering-dark.png" alt="Admin Multi-Role Rostering" width="48%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/nurse/screenshots/01_nurse_dashboard.png" alt="Nurse Dashboard" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/nurse/screenshots/02_nurse_triage_vitals_modal.png" alt="Nurse Triage & Vitals Modal" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/nurse/screenshots/07_nurse_procedures.png" alt="Nursing Procedures" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/nurse/screenshots/08_nurse_shift_handover.png" alt="Nurse SBAR Shift Handover" width="49%" />
 </div>
 
 ---
 
-### 4. Financial Accountant
-- **Accounts Receivable & Payable:** Aging ledgers, payment settlement modals, and supplier invoice registration.
-- **Electronic Insurance Clearinghouse:** Batch claim submission, pre-authorization codes, and remittance reconciliations.
-- **Payroll & Commission Disbursements:** Doctor consultation fees and staff payroll execution.
+### 4. Front-Desk Receptionist (`Receptionist`)
+> Patient intake registration, appointment booking wizard, check-in queue management, and front-desk billing & shift reconciliation.
 
 <div align="center">
-  <img src="screenshots/roles/accountant/02_invoices_and_ar_ledger_light.png" alt="Accountant AR Ledger" width="48%" />
-  <img src="screenshots/roles/accountant/05_insurance_claims_clearinghouse_light.png" alt="Insurance Claims Clearinghouse" width="48%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/receptionist/screenshots/01_receptionist_dashboard.png" alt="Receptionist Dashboard" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/receptionist/screenshots/02_receptionist_appointments.png" alt="Receptionist Appointments & Check-In" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/receptionist/screenshots/03_receptionist_book_appointment.png" alt="Book Appointment Wizard" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/receptionist/screenshots/08_receptionist_billing_reconciliation.png" alt="Receptionist Shift Reconciliation" width="49%" />
 </div>
 
 ---
 
-### 5. Dispensary Pharmacist
-- **Live Prescription Queue:** Real-time dispensing feed populated directly from doctor SOAP sign-offs.
-- **Drug Formulary Catalog:** Safety stock thresholds, automated reorder alerts, and batch expiry dates.
-- **Schedule II Controlled Substances Audit:** Dual-signature dispensing verification and digital audit trails.
+### 5. Dispensary Pharmacist (`Pharmacist`)
+> Live prescription dispense queue, Counter Point-of-Sale (POS), Drug Formulary management, medicine registration, and Controlled Substances Safe Audit.
 
 <div align="center">
-  <img src="screenshots/roles/pharmacist/02_prescription_orders_queue_dark.png" alt="Pharmacist Prescription Queue" width="48%" />
-  <img src="screenshots/roles/pharmacist/07_drug_formulary_catalog_light.png" alt="Pharmacist Drug Formulary" width="48%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/pharmacist/screenshots/02_pharmacist_dispense_queue.png" alt="Pharmacist Dispense Queue" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/pharmacist/screenshots/03_pharmacist_counter_pos.png" alt="Pharmacy Counter POS" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/pharmacist/screenshots/04_pharmacist_formulary.png" alt="Drug Formulary" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/pharmacist/screenshots/07_pharmacist_controlled_audit.png" alt="Controlled Substances Safe Audit" width="49%" />
 </div>
 
 ---
 
-### 6. Laboratory Technician
-- **Specimen Accessioning:** Unique barcode generation and specimen collection tracking.
-- **Diagnostic Analyzer Worklist:** Automated test panels (CBC, Comprehensive Metabolic, Lipid Profile).
-- **Panic Value Alerts:** Immediate visual flags when critical clinical delta-checks fail.
+### 6. Financial Accountant (`Accountant`)
+> Complete financial control center: Invoices, Insurance Claims, Adjustments, Expenses, Petty Cash, Staff Payroll, End-of-Day Reconciliation, and Financial Reports.
 
 <div align="center">
-  <img src="screenshots/roles/lab-technician/02_diagnostic_worklist_grid_dark.png" alt="LIMS Diagnostic Worklist" width="95%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/accountant/screenshots/01_accountant_dashboard.png" alt="Accountant Dashboard" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/accountant/screenshots/02_accountant_billing_invoices.png" alt="Accountant Invoices Ledger" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/accountant/screenshots/04_accountant_billing_claims.png" alt="Insurance Claims Clearinghouse" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/accountant/screenshots/10_accountant_reports.png" alt="Financial & Revenue Reports" width="49%" />
 </div>
 
 ---
 
-### 7. Diagnostic Radiologist
-- **Modality Worklist (MWL):** Real-time queue for X-Ray, CT, MRI, and Ultrasound suites.
-- **Web-PACS Workstation:** Embedded DICOM viewer with window leveling, zoom, pan, and measurement tools.
-- **Structured Radiological Reports:** BIRADS/RECIST standard reporting templates with digital signature sign-off.
+### 7. Laboratory Technician (`LabTechnician`)
+> Full 7-tab LIMS workflow: Orders Worklist, Sample Accessioning, Result Execution, Reagents Inventory, Stock Requisitions, Equipment QC, and Test Catalog.
 
 <div align="center">
-  <img src="screenshots/roles/radiologist/07_web_pacs_dicom_viewer_workstation.png" alt="Web-PACS DICOM Workstation" width="95%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/lab_technician/screenshots/01_lab_dashboard.png" alt="Lab Dashboard" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/lab_technician/screenshots/02_lab_worklist_tab.png" alt="Lab Worklist Tab" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/lab_technician/screenshots/04_lab_accession_tab.png" alt="Lab Sample Accessioning" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/lab_technician/screenshots/05_lab_execution_tab.png" alt="Lab Result Execution" width="49%" />
 </div>
 
 ---
 
-### 8. Front-Desk Receptionist
-- **Arrivals & Queue Desk:** Walk-in registration, check-in queue tickets, and doctor assignment.
-- **Master Patient Index (MPI):** Fast lookup by National ID, phone number, or MRN with insurance status check.
-- **Cashier Invoicing & Payments:** Shift drawer balancing, cash float reconciliation, and PDF receipts.
+### 8. Diagnostic Radiologist (`Radiologist`)
+> Full 6-tab RIS & Web-PACS workflow: Overview, Modality Worklist, Diagnostic Image Viewer, Structured Reporting, Radiation Safety, and Imaging Suites.
 
 <div align="center">
-  <img src="screenshots/roles/receptionist/03_arrivals_and_queue_desk_light.png" alt="Receptionist Arrivals Desk" width="48%" />
-  <img src="screenshots/roles/receptionist/05_book_appointment_consultation_form_light.png" alt="Appointment Booking Form" width="48%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/radiologist/screenshots/01_radiologist_dashboard.png" alt="Radiology Dashboard" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/radiologist/screenshots/06_radiologist_viewer_tab.png" alt="Radiology Image Viewer" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/radiologist/screenshots/07_radiologist_reports_tab.png" alt="Radiology Diagnostic Reports" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/radiologist/screenshots/08_radiologist_safety_tab.png" alt="Radiation Safety & Compliance" width="49%" />
 </div>
 
 ---
 
-### 9. Patient Portal
-- **Personal Health Record (PHR):** Secure access to diagnosis history, doctor consultation notes, and vitals timeline.
-- **Prescription Refills & Lab Reports:** Instant PDF download of certified laboratory results and medication regimens.
+### 9. Patient Health Portal (`Patient`)
+> Self-service patient portal for booking appointments, viewing released lab and radiology results, checking active prescriptions, and reviewing clinic invoices.
 
 <div align="center">
-  <img src="screenshots/roles/patient/01_dashboard_light.png" alt="Patient Portal" width="95%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/patient/screenshots/01_patient_portal_home.png" alt="Patient Portal Home" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/patient/screenshots/04_patient_medical_file.png" alt="Patient Medical Record" width="49%" />
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/patient/screenshots/05_patient_prescriptions.png" alt="Patient Prescriptions" width="49%" />
+  <img src="https://raw.githubusercontent.com/Merdikai/ClinicManagementSystem/main/project-documentation/patient/screenshots/06_patient_invoices.png" alt="Patient Invoices" width="49%" />
 </div>
 
 ---
 
 ## 📐 The 4 Core Enterprise UI Design Patterns
 
-MediFlow strictly enforces 4 foundational UI design patterns:
-
-### 1. Skeleton Loaders (`<app-skeleton>`)
-Replaces generic spinning wheels with content-shaped shimmering placeholders:
-- Variants: `text`, `row`, `card`, `avatar`, and `table`.
-- Shimmer animation: Subtle, CSS `@keyframes` with accessible contrast matching the current theme.
-
-### 2. Semantic Color System
-Color conveys clinical and financial state, never mere decoration:
-- **Success / Positive (`#2e7d32`):** Completed, Paid, Checked-In, Normal Vitals.
-- **Warning / Attention (`#ed6c02`):** Scheduled, Partially Paid, Low Stock, Abnormal Delta.
-- **Danger / Critical (`#c62828`):** Cancelled, Unpaid, Out of Stock, Panic Lab Value, Resuscitation Acuity.
-- **Info / Neutral (`#0288d1`):** In-Consultation, Informational badges.
-
-### 3. Clutter-Free Ergonomic Workflows
-- **Modern Sidebar:** Crisp active pill indicator, subtle hover states, brand emblem, and role badge.
-- **Eliminated Distractions:** Zero decorative hero banners, unneeded gradients, or redundant icons.
-- **Consistent Page Layouts:** Every screen features an accessible `<app-page-header>` with clear actions.
-
-### 4. WCAG 2.1 AA Accessibility & Mobile/Tablet Responsiveness
-- **Mobile Slide-Over Drawer:** Off-canvas navigation drawer with backdrop and auto-close on navigation (`<= 960px`), paired with `100dvh` dynamic viewport sizing and safe-area insets.
-- **Dedicated Responsive System ([`_responsive.scss`](src/styles/_responsive.scss)):** 2-column compact mobile KPI grids, fluid `clamp()` typography, `44×44px` coarse-pointer touch targets, scrollable tables, and `90dvh` mobile-adapted modals.
-- **Full Keyboard Navigation:** Logical tab sequences across all data tables, filters, and modal dialogues.
-- **Visible Focus Rings:** High-visibility focus rings on all interactive elements.
-- **Screen Reader Support:** Semantic HTML (`<main>`, `<nav>`, `<h1>`), explicit `aria-label` tags, and `aria-live="polite"` snackbar announcements.
+1. **Skeleton Loaders (`<app-skeleton>`):** Content-shaped shimmering placeholders (`text`, `row`, `card`, `avatar`, `table`) instead of jarring spinners.
+2. **Semantic Color System:** Color communicates clinical/financial state (`#2e7d32` Success, `#ed6c02` Warning, `#c62828` Critical, `#0288d1` Info), never mere decoration.
+3. **Clutter-Free Ergonomic Workflows:** Consistent `<app-page-header>`, clean sidebar with role-gated links, and zero decorative hero clutter.
+4. **WCAG 2.1 AA Accessibility & Mobile/Tablet Responsiveness:** Mobile slide-over drawer (`<= 960px`), [`_responsive.scss`](src/styles/_responsive.scss), `44×44px` touch targets, full keyboard navigation, visible focus rings, and `aria-live="polite"` notifications.
 
 ---
 
@@ -247,14 +253,14 @@ flowchart TD
         NotificationService["NotificationService (MatSnackBar)"]
     end
 
-    subgraph Backend["MediFlow Backend API"]
-        API["ASP.NET Core 10 Web API (:5041)"]
-        Hubs["SignalR Hubs (:5041/hubs)"]
+    subgraph Backend["CliniCare Backend API"]
+        API["ASP.NET Core 10 Web API"]
+        Hubs["SignalR Hubs (/hubs)"]
     end
 
     UI --> State
     State --> Services
-    Services <-->|REST HTTP| API
+    Services <-->|REST HTTPS| API
     Services <-->|WebSockets| Hubs
 ```
 
@@ -264,42 +270,28 @@ flowchart TD
 
 ```
 clinic-client/
-├── screenshots/                     # 📸 High-resolution UI screenshots across all 9 roles
-│   └── roles/                       # (admin, doctor, nurse, receptionist, pharmacist, accountant, ...)
 ├── src/
 │   ├── app/
-│   │   ├── core/                    # Core singleton services, guards, and interceptors
-│   │   │   ├── auth/                # JWT authentication service & storage
-│   │   │   ├── guards/              # RoleGuard & AuthGuard
-│   │   │   ├── interceptors/        # JwtInterceptor, ErrorInterceptor
-│   │   │   ├── real-time/           # SignalrService for live clinical queues
-│   │   │   └── theme/               # ThemeService (Deep Dark Blue & Light)
 │   │   ├── features/                # 9 Clinical & Operational feature modules
-│   │   │   ├── appointments/        # Booking, doctor schedules, waitlists
-│   │   │   ├── billing/             # Invoices, cashier drawer, insurance claims
-│   │   │   ├── consultations/       # SOAP encounters, EMR clinical notes
-│   │   │   ├── dashboard/           # 9 Role-specific high-density dashboards
-│   │   │   ├── lab/                 # LIMS accessioning & test worklist
-│   │   │   ├── patients/            # Master Patient Index (MPI) & registration
-│   │   │   ├── pharmacy/            # PIS dispensing & drug formulary
-│   │   │   ├── radiology/           # RIS modality worklist & DICOM viewer
-│   │   │   ├── triage/              # Emergency nurse triage desk & vitals
-│   │   │   └── user-management/     # Staff directory, PBAC matrix, rostering
-│   │   ├── shared/                  # Reusable UI components & design primitives
-│   │   │   ├── skeleton/            # <app-skeleton> loading shimmer
-│   │   │   ├── status-chip/         # <app-status-chip> semantic status badges
-│   │   │   ├── empty-state/         # <app-empty-state> zero-data placeholders
-│   │   │   └── page-header/         # <app-page-header> standardized header bar
-│   │   └── shell/                   # Application layout shell (Sidebar, Topbar)
-│   ├── assets/                      # Static branding and icons
-│   ├── environments/                # Environment configs (development, production)
-│   └── styles/                      # Global SCSS tokens, Material theme & responsive rules
-│       ├── _tokens.scss             # Deep Dark Blue & Light CSS custom properties
-│       ├── _material-theme.scss     # Angular Material M3 overrides
-│       └── _responsive.scss         # Mobile & tablet breakpoints, touch targets & dialogs
+│   │   │   ├── appointment-booking/ # Booking wizard & slot picker
+│   │   │   ├── appointment-list/    # Check-in & schedule queue
+│   │   │   ├── billing/             # Invoices, claims, adjustments, payroll, EOD
+│   │   │   ├── dashboard/           # 9 Role-specific dashboards
+│   │   │   ├── doctor-portal/       # Consultations, SOAP modal, InBasket, My Patients
+│   │   │   ├── laboratory/          # 7-tab LIMS suite
+│   │   │   ├── nursing-procedures/  # Nurse triage & procedures
+│   │   │   ├── patient-detail/      # Complete patient EMR chart
+│   │   │   ├── patient-portal/      # Patient self-service views
+│   │   │   ├── pharmacy/            # Dispense queue, POS, formulary, audit
+│   │   │   ├── radiology/           # 6-tab RIS & DICOM viewer
+│   │   │   └── user-management/     # Staff directory, PBAC, HIPAA audit, roster
+│   │   ├── services/                # HTTP API services, Auth, SignalR, LiveSync
+│   │   ├── shared/                  # Reusable UI primitives (skeleton, status-chip, page-header)
+│   │   └── shell/                   # Application shell (Sidebar, Topbar, Theme Toggle)
+│   ├── environments/                # Development & production API URLs
+│   └── styles/                      # _tokens.scss, _material-theme.scss, _responsive.scss
 ├── vercel.json                      # Vercel SPA rewrite configuration
 ├── vitest.config.ts                 # Vitest runner configuration
-├── angular.json                     # Angular CLI build configuration
 └── package.json                     # Dependencies & scripts
 ```
 
@@ -310,61 +302,39 @@ clinic-client/
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v22.x LTS or higher)
 - [npm](https://www.npmjs.com/) (v10.x or higher)
-- Running instance of the [MediFlow Backend API](https://github.com/Merdikai/ClinicManagementSystem) on `http://localhost:5041`
+- Running instance of the [CliniCare Backend API](https://github.com/Merdikai/ClinicManagementSystem) on `http://localhost:5041`
 
-### Step 1: Clone Repository
 ```bash
 git clone https://github.com/Merdikai/Clinic-client.git
 cd Clinic-client
-```
-
-### Step 2: Install Dependencies
-```bash
 npm install
-```
-
-### Step 3: Start Local Development Server
-```bash
 npm start
 ```
-The application will launch at `http://localhost:4200/`.
+The application launches locally at `http://localhost:4200/`.
 
 ---
 
 ## 🧪 Automated Testing with Vitest
 
-MediFlow Web Client uses [Vitest](https://vitest.dev/) for high-speed unit and component testing:
-
 ```
 Test Files: 17 passed (17)
 Tests:      25 passed (25)
-Duration:   Clean execution with zero failures
 ```
 
-### Run Test Suite
 ```bash
-# Run tests once
+# Run unit tests
 npm test
 
-# Run tests in watch mode
-npm run test:watch
-```
-
-### Build Production Bundle
-```bash
+# Build production bundle
 npm run build
 ```
-Compiled, optimized artifacts are generated in the `dist/` directory.
 
 ---
 
-## 🔗 Companion Backend API
-
-This client connects to the **MediFlow Enterprise Backend API**:
+## 🔗 Live Links & Companion Backend API
+- **Website URL (Frontend):** [https://clinic-management-lake-eight.vercel.app](https://clinic-management-lake-eight.vercel.app)
+- **Backend API:** [https://clinic-management-api-kitk.onrender.com](https://clinic-management-api-kitk.onrender.com)
 - **Backend Repository:** [Merdikai/ClinicManagementSystem](https://github.com/Merdikai/ClinicManagementSystem)
-- **Technology:** .NET 10, PostgreSQL 17, MediatR CQRS, EF Core, SignalR WebSockets
-
----
 
 <div align="center">
   <sub>Engineered for clinical precision, performance, and healthcare excellence.</sub>
