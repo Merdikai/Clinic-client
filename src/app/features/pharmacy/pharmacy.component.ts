@@ -213,11 +213,15 @@ export class PharmacyComponent implements OnInit {
   constructor() {
     this.liveSyncService.lowStockAlert$.pipe(takeUntilDestroyed()).subscribe(() => {
       this.medicineStore.loadMedicines();
-      this.loadMetrics();
+      if (!this.isDoctor() && !this.isNurse() && !this.isPatient()) {
+        this.loadMetrics();
+      }
     });
     this.liveSyncService.appointmentUpdated$.pipe(takeUntilDestroyed()).subscribe(() => {
       this.loadPrescriptions();
-      this.loadMetrics();
+      if (!this.isDoctor() && !this.isNurse() && !this.isPatient()) {
+        this.loadMetrics();
+      }
     });
     this.router.events
       .pipe(
@@ -231,10 +235,12 @@ export class PharmacyComponent implements OnInit {
 
   ngOnInit(): void {
     this.medicineStore.loadMedicines();
-    this.loadMetrics();
     this.loadPrescriptions();
-    this.loadRequisitions();
-    this.loadControlledLogs();
+    if (!this.isDoctor() && !this.isNurse() && !this.isPatient()) {
+      this.loadMetrics();
+      this.loadRequisitions();
+      this.loadControlledLogs();
+    }
     this.syncTabWithRoute();
   }
 

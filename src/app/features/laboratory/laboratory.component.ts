@@ -350,12 +350,16 @@ export class LaboratoryComponent implements OnInit {
 
   ngOnInit() {
     this.labStore.loadOrders();
-    this.labStore.loadTemplates();
+    if (!this.isNurse()) {
+      this.labStore.loadTemplates();
+    }
     this.labStore.loadMetrics();
     this.loadPatients();
-    this.loadReagents();
-    this.loadRequisitions();
-    this.loadEquipmentLogs();
+    if (!this.isDoctor() && !this.isNurse()) {
+      this.loadReagents();
+      this.loadRequisitions();
+      this.loadEquipmentLogs();
+    }
 
     this.route.queryParams.subscribe(params => {
       const tab = params['tab'];
