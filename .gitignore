@@ -99,6 +99,8 @@ Desktop.ini
 # ==========================================
 *.tmp
 *.bak
+~$*.docx
+~$*.xlsx
 scratch/
 scratch_*.txt
 extracted_diff.txt
@@ -108,6 +110,8 @@ extracted_diff.txt
 # ==========================================
 !screenshots/
 !screenshots/**
+!project-documentation/
+!project-documentation/**
 !docs/
 !docs/**
 !src/assets/**
